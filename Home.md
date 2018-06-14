@@ -11,6 +11,9 @@ kh.web.controller
 kh.web.messagesDAO
  : MessagesDAO
 
+public int insertData(MessagesDTO DTO);
+public List<MessagesDTO> selectData();
+
 kh.web.messagesDTO
  : MessagesDTO
 
